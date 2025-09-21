@@ -1,0 +1,166 @@
+{
+  "info": {
+    "name": "Meal Planner API",
+    "description": "AI-powered meal planning API with MongoDB integration",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Frontend Direct - Demo User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user\": {\n    \"userId\": \"demo_user_123\",\n    \"preferences\": {\n      \"dietary\": [\"vegetarian\"],\n      \"cuisines\": [\"North Indian\", \"Gujarati\"],\n      \"allergies\": [\"dairy\"],\n      \"healthGoals\": [\"muscle-building\"],\n      \"maxCalories\": 2200,\n      \"minProtein\": 90,\n      \"maxCarbs\": 200,\n      \"maxFats\": 75,\n      \"dailyBudget\": 300\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/meal-plan/frontend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "meal-plan", "frontend"]
+        }
+      }
+    },
+    {
+      "name": "Frontend Direct - Budget User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user\": {\n    \"userId\": \"budget_user_456\",\n    \"preferences\": {\n      \"dietary\": [\"vegetarian\"],\n      \"cuisines\": [\"Gujarati\", \"South Indian\"],\n      \"allergies\": [],\n      \"healthGoals\": [\"weight-loss\"],\n      \"maxCalories\": 1600,\n      \"minProtein\": 60,\n      \"maxCarbs\": 180,\n      \"maxFats\": 50,\n      \"dailyBudget\": 120\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/meal-plan/frontend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "meal-plan", "frontend"]
+        }
+      }
+    },
+    {
+      "name": "Frontend Direct - Fitness User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user\": {\n    \"userId\": \"fitness_user_789\",\n    \"preferences\": {\n      \"dietary\": [\"vegetarian\"],\n      \"cuisines\": [\"North Indian\", \"Punjabi\", \"South Indian\"],\n      \"allergies\": [\"nuts\"],\n      \"healthGoals\": [\"muscle-building\", \"weight-gain\"],\n      \"maxCalories\": 2800,\n      \"minProtein\": 140,\n      \"maxCarbs\": 350,\n      \"maxFats\": 100,\n      \"dailyBudget\": 400\n    }\n  }\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/meal-plan/frontend",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "meal-plan", "frontend"]
+        }
+      }
+    },
+    {
+      "name": "User-Based Request (MongoDB)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"test_mongo_user\",\n  \"message\": \"Generate a healthy meal plan for me\",\n  \"customBudget\": 350,\n  \"days\": 7\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/meal-plan/user",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "meal-plan", "user"]
+        }
+      }
+    },
+    {
+      "name": "Search Recipes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"dietary\": [\"vegetarian\"],\n  \"cuisines\": [\"North Indian\"],\n  \"allergies\": [],\n  \"maxBudget\": 150,\n  \"limit\": 10\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/recipes/search",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "recipes", "search"]
+        }
+      }
+    },
+    {
+      "name": "Dataset Statistics",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/dataset/stats",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "dataset", "stats"]
+        }
+      }
+    },
+    {
+      "name": "Get Available Cuisines",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/cuisines",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "cuisines"]
+        }
+      }
+    }
+  ]
+}

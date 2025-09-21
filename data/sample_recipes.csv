@@ -1,0 +1,11 @@
+recipe_id,name,cuisine,calories,protein,carbs,fats,allergens,dietary_tags,ingredients,prep_time,cost_estimate
+1,Dal Tadka,North Indian,180,12,28,4,,"vegetarian,vegan","yellow lentils,turmeric,cumin,garlic,onion",30,25
+2,Paneer Butter Masala,North Indian,320,18,12,24,dairy,vegetarian,"paneer,tomato,cream,butter,cashews",45,80
+3,Sambar,South Indian,120,8,20,2,,"vegetarian,vegan","toor dal,drumstick,okra,tamarind,curry leaves",40,35
+4,Masala Dosa,South Indian,280,8,48,6,,"vegetarian,vegan","rice,urad dal,potato,curry leaves,mustard seeds",60,40
+5,Rajma Chawal,North Indian,350,15,55,8,,"vegetarian,vegan","kidney beans,rice,onion,tomato,garam masala",90,45
+6,Idli Sambar,South Indian,200,10,35,3,,"vegetarian,vegan","rice,urad dal,toor dal,vegetables,coconut",120,30
+7,Chole Bhature,Punjabi,450,12,65,16,gluten,vegetarian,"chickpeas,flour,yogurt,oil,spices",75,60
+8,Palak Paneer,North Indian,280,16,8,20,dairy,vegetarian,"spinach,paneer,cream,garlic,garam masala",35,70
+9,Upma,South Indian,220,6,40,5,,"vegetarian,vegan","semolina,vegetables,curry leaves,mustard seeds",20,25
+10,Aloo Gobi,North Indian,160,4,25,6,,"vegetarian,vegan","potato,cauliflower,turmeric,cumin,ginger",30,35
